@@ -11,8 +11,9 @@ export default {
         accent: 'hsl(160, 70%, 45%)',
         primary: 'hsl(210, 70%, 50%)',
         surface: 'hsl(210, 20%, 12%)',
-        'text-primary': 'hsl(210, 10%, 85%)',
-        'text-secondary': 'hsl(210, 10%, 65%)',
+        'surface-light': 'hsl(210, 20%, 16%)',
+        'text-primary': 'hsl(210, 10%, 90%)',
+        'text-secondary': 'hsl(210, 10%, 70%)',
         border: 'hsl(210, 20%, 20%)',
       },
       borderRadius: {
@@ -25,8 +26,8 @@ export default {
         'md': '12px',
         'sm': '8px',
       },
-      boxShadow: {
-        'card': '0 8px 24px hsla(0, 0%, 0%, 0.12)',
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
       },
       animation: {
         'fade-in': 'fadeIn 0.25s cubic-bezier(0.22,1,0.36,1)',
